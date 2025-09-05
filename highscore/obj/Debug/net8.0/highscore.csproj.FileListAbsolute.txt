@@ -1,0 +1,14 @@
+C:\Users\dante.harhoff\Documents\Programmering2\highscoreövning\highscore\bin\Debug\net8.0\highscore.exe
+C:\Users\dante.harhoff\Documents\Programmering2\highscoreövning\highscore\bin\Debug\net8.0\highscore.deps.json
+C:\Users\dante.harhoff\Documents\Programmering2\highscoreövning\highscore\bin\Debug\net8.0\highscore.runtimeconfig.json
+C:\Users\dante.harhoff\Documents\Programmering2\highscoreövning\highscore\bin\Debug\net8.0\highscore.dll
+C:\Users\dante.harhoff\Documents\Programmering2\highscoreövning\highscore\bin\Debug\net8.0\highscore.pdb
+C:\Users\dante.harhoff\Documents\Programmering2\highscoreövning\highscore\obj\Debug\net8.0\highscore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dante.harhoff\Documents\Programmering2\highscoreövning\highscore\obj\Debug\net8.0\highscore.AssemblyInfoInputs.cache
+C:\Users\dante.harhoff\Documents\Programmering2\highscoreövning\highscore\obj\Debug\net8.0\highscore.AssemblyInfo.cs
+C:\Users\dante.harhoff\Documents\Programmering2\highscoreövning\highscore\obj\Debug\net8.0\highscore.csproj.CoreCompileInputs.cache
+C:\Users\dante.harhoff\Documents\Programmering2\highscoreövning\highscore\obj\Debug\net8.0\highscore.dll
+C:\Users\dante.harhoff\Documents\Programmering2\highscoreövning\highscore\obj\Debug\net8.0\refint\highscore.dll
+C:\Users\dante.harhoff\Documents\Programmering2\highscoreövning\highscore\obj\Debug\net8.0\highscore.pdb
+C:\Users\dante.harhoff\Documents\Programmering2\highscoreövning\highscore\obj\Debug\net8.0\highscore.genruntimeconfig.cache
+C:\Users\dante.harhoff\Documents\Programmering2\highscoreövning\highscore\obj\Debug\net8.0\ref\highscore.dll
